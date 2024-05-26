@@ -1,5 +1,3 @@
-Welcome to the ISPC-Grupo-Booleano- wiki!
-
 
 Conformación del grupo como instrumento legal
 
