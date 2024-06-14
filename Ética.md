@@ -82,3 +82,8 @@ Identificación de Datos Sensibles, Política de Seguridad de la Información, A
 El Convenio de Budapest sobre Cibercrimen proporciona también un marco legal internacional que respalda a la empresa en caso de adulteración de datos de la base de datos a nivel internacional. Este convenio establece medidas para combatir el cibercrimen, incluyendo la protección de la integridad de los datos y la cooperación entre países para investigar y enjuiciar delitos cibernéticos.
 
 Si un usuario nos denuncia por divulgación de sus datos personales, puede recurrir a la Ley de Protección de Datos Personales - _Ley 25.326 _y otras disposiciones legales relacionadas con la privacidad y la protección de datos. La empresa debe asegurarse de cumplir con las obligaciones establecidas en estas leyes y tomar medidas para proteger la privacidad de los usuarios. En caso de una denuncia, la empresa debe colaborar con las autoridades y demostrar que ha cumplido con todas las normativas de protección de datos vigentes.
+
+
+
+
+# VIDEO PROYECTO - GRUPO 25
