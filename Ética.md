@@ -87,4 +87,6 @@ Si un usuario nos denuncia por divulgación de sus datos personales, puede recur
 
 
 # VIDEO PROYECTO - GRUPO 25
+
+Se adjunta link del video donde se explica brevemente lo realizado durante el proyecto.
 [https://vimeo.com/958343383/0abeda1bfc?share=copy](https://vimeo.com/958343383/0abeda1bfc?share=copy)
